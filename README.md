@@ -71,3 +71,9 @@ python testes/interferencia_amostra.py   # interferência por amostragem
 ```
 
 Requer o módulo `bpy` (Blender como módulo Python: `pip install bpy`).
+
+## Sobre o projeto
+
+Modelo paramétrico desenvolvido em Python + Blender (`bpy`), com foco em printabilidade na Bambu Lab A1.
+
+O processo de design, ajustes de folga, ripas e otimização das peças foi feito de forma iterativa com auxílio do **Grok** (para geração e refinamento de ideias, análise de encaixes e sugestões de melhorias estruturais).
